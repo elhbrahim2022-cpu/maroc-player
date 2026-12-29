@@ -1,0 +1,16 @@
+{
+  "home": "https://elhbrahim2022-cpu.github.io/maroc-player/",
+  "site": "https://marocplayer.com",
+  "published": "2026-12-29",
+  "windows": {
+    "file": "Maroc-Player-Setup.exe",
+    "version": "1.0.0",
+    "sha256": "6d2105356e74ccfd615bf225cbd59740c721cf1a7aac60230491264b57cee7c7"
+  },
+  "android": {
+    "file": "maroc-player.apk",
+    "version": "1.0.1",
+    "sha256": "48a9b7bcd8789940df8c9f11f83196d84ce97e8cfdf5900c9a488429765fe3d5"
+  },
+  "downloader": "9751391"
+}
